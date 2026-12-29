@@ -1,19 +1,37 @@
-name: Generate Datas
+name: Refresh profile graphics
 
 on:
-  schedule: # execute every 12 hours
-    - cron: "* */12 * * *"
+  schedule:
+    - cron: "17 */12 * * *"
   workflow_dispatch:
+  push:
+    branches: [main]
+    paths:
+      - scripts/profile-stats.mjs
+      - .github/workflows/snake.yml
 
-# Allow the workflow to push the generated SVG to the repository
 permissions:
   contents: write
 
+concurrency:
+  group: profile-graphics
+  cancel-in-progress: false
+
 jobs:
   build:
-    name: Jobs to update datas
+    name: Publish stats and contribution snakes
     runs-on: ubuntu-latest
+    timeout-minutes: 10
     steps:
+      - uses: actions/checkout@11d5960a326750d5838078e36cf38b85af677262 # v4
+        with:
+          persist-credentials: false
+      - name: Render public repository stats
+        run: |
+          mkdir -p dist
+          node scripts/profile-stats.mjs dist/github-stats.svg
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
       - uses: Platane/snk@v3
         with:
           github_user_name: abhir4j
