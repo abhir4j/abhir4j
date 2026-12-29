@@ -1,78 +1,59 @@
-<h1 align="center">
-  <br />
-  <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=900&size=28&pause=800&color=FB4934&center=true&vCenter=true&width=800&lines=%F0%9F%91%8B+Hi+there!;I'm+ABHIRAJ+SINGH+-+welcome+to+my+GitHub+page" alt="Typing SVG" />
-  <br />
-</h1>
-
 <p align="center">
-  <img src="https://komarev.com/ghpvc/?username=abhir4j&style=for-the-badge&color=fb4934" alt="Profile Views" />
+  <img src="./assets/profile.svg" width="100%" alt="Abhiraj Singh (@abhir4j) · Web development and competitive programming">
 </p>
 
 <p align="center">
-  <a href="https://www.linkedin.com/in/abhirajsingh38/" target="_blank"><img src="https://img.shields.io/badge/linkedin-%230077B5.svg?style=for-the-badge&logo=linkedin&logoColor=white" alt="LinkedIn" /></a>
-  <a href="mailto:abhirajsingh38@gmail.com"><img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Gmail" /></a>
-  <a href="https://www.instagram.com/ar4mbh/" target="_blank"><img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white" alt="Instagram" /></a>
-  <a href="https://discord.com/users/752871497411985541" target="_blank"><img src="https://img.shields.io/badge/Discord-%235865F2.svg?style=for-the-badge&logo=discord&logoColor=white" alt="Discord" /></a>
+  <a href="https://abhiraj-singh.vercel.app"><strong>Portfolio</strong></a> ·
+  <a href="https://www.linkedin.com/in/abhirajsingh38/">LinkedIn</a> ·
+  <a href="mailto:abhirajsingh38@gmail.com">Email</a> ·
+  <a href="https://leetcode.com/u/abhirajsingh38/">LeetCode</a> ·
+  <a href="https://codeforces.com/profile/ar4mbh/">Codeforces</a>
 </p>
 
-##  About Me
+I’m **Abhiraj**, an undergraduate who builds web apps and solves programming problems in C++. To learn system design, I built a tool that lets me break a service and see what still works.
 
--  I'm an undergraduate student enthusiastically pursuing a career in **Software Engineering**.
--  I love building exciting **Full Stack Web Applications** and tackling new challenges.
--  Currently expanding my knowledge in **system architecture** and modern web technologies.
--  I'm always looking to collaborate on **Open Source projects** and connect with the tech community!
--  Ask me about **JavaScript, React, Node.js, and MongoDB**—or just drop by to say hi.
--  Fun fact: I love discovering creative coding techniques and exploring the vibrant world of open source.
+## [Arcwire](https://arcwire-azure.vercel.app) &nbsp;·&nbsp; A playground for system design
 
-##  My Tech Stack
+**If the email queue goes down, can an order still reach the database?**
 
-###  Programming Languages
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=js,py,java,cpp,php,html,css,sql" alt="Programming Languages" />
-</p>
+In Arcwire, you can write a design doc beside a diagram, link a sentence to a service, and see which paths survive an outage. It runs in your browser, even offline.
 
-###  Frameworks & Libraries
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,spring,tailwind" alt="Frameworks and Libraries" />
-</p>
+[Open Arcwire ↗](https://arcwire-azure.vercel.app) &nbsp;·&nbsp; [Read the project notes](https://github.com/abhir4j/Arcwire)
 
-### 🗄️ Databases
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=mysql,postgres,mongodb,redis" alt="Databases" />
-</p>
+> Try it in **Checkout system**. Select **Simulate**, then click **Event queue**. The email worker loses its only route, but the order service can still reach PostgreSQL.
 
-### ☁️ Cloud & DevOps
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=docker,kubernetes,azure,aws,githubactions" alt="Cloud and DevOps" />
-</p>
+## More of my work
 
-### 🛠️ Tools & Platforms
-<p align="left">
-  <img src="https://skillicons.dev/icons?i=git,github,vscode,idea,postman,bash,linux" alt="Tools and Platforms" />
-</p>
+| Project | What’s inside |
+| --- | --- |
+| [Xecute OS](https://github.com/abhir4j/habit-tracker) | A weekly habit tracker with streaks, daily tasks and progress saved in the browser. |
+| [LeetCode](https://github.com/abhir4j/LeetCode) | C++ solutions you can run locally, including [Set Mismatch](https://github.com/abhir4j/LeetCode/blob/main/Problems/Set_Mismatch.cpp) and [Two Sum](https://github.com/abhir4j/LeetCode/blob/main/Problems/Two_Sum.cpp). |
+| [Codeforces](https://github.com/abhir4j/CodeForces-Problemset) | My 800-rated practice set, from [Watermelon](https://github.com/abhir4j/CodeForces-Problemset/blob/main/800%20Rated%20Problems/4A-watermelon.cpp) to [Team](https://github.com/abhir4j/CodeForces-Problemset/blob/main/800%20Rated%20Problems/231A-Team.cpp). |
+| [Portfolio](https://github.com/abhir4j/abhiraj-portfolio) | My personal site and blog, built with Astro and TypeScript. |
 
-## 📊 GitHub Stats
+**Tools I use** &nbsp; `JavaScript` `React` `Node.js` `MongoDB` `C++` `Git`
+
+## GitHub activity
+
+[![GitHub stats and top languages by source bytes](https://raw.githubusercontent.com/abhir4j/abhir4j/output/github-stats.svg)](https://github.com/abhir4j/abhir4j/blob/output/github-stats.svg)
+
+<details>
+<summary>How I count these stats</summary>
+
+I count stars across my public repositories and C++ solution files in my LeetCode and Codeforces collections. The language chart compares the size of recognized source files on each default branch. It skips forks, this profile, and common dependency and build folders.
+
+[GitHub Actions](https://github.com/abhir4j/abhir4j/actions/workflows/snake.yml) refreshes the graphics twice a day. [View the calculation](./scripts/profile-stats.mjs).
+
+</details>
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abhir4j/abhir4j/output/snake-royal-v3-dark.svg">
+  <img src="https://raw.githubusercontent.com/abhir4j/abhir4j/output/snake-royal-v3.svg" alt="A snake tracing my GitHub contribution history" width="100%">
+</picture>
 
 <p align="center">
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=abhir4j&layout=compact&theme=gruvbox&cache_seconds=86400" alt="Top Languages" />
-  &nbsp;
-  <img src="https://github-readme-stats.vercel.app/api?username=abhir4j&show_icons=true&theme=gruvbox&cache_seconds=86400" alt="abhir4j's GitHub stats" />
+  <strong>Want to build a developer tool together?</strong><br>
+  <a href="mailto:abhirajsingh38@gmail.com">Send me an email</a> &nbsp;·&nbsp;
+  <a href="https://discord.com/users/752871497411985541">Discord</a> &nbsp;·&nbsp;
+  <a href="https://www.instagram.com/ar4mbh/">Instagram</a>
 </p>
-
-<p align="center">
-  <img src="https://github-readme-activity-graph.vercel.app/graph?username=abhir4j&bg_color=282828&color=ebdbb2&line=fb4934&point=fabd2f&area=true&hide_border=true" alt="abhir4j's Activity Graph" />
-</p>
-
-<h2 align="center">🐍 My Contribution Graph 🐍</h2>
-
-<p align="center">
-  <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/abhir4j/abhir4j/output/snake-royal-v3-dark.svg" />
-    <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/abhir4j/abhir4j/output/snake-royal-v3.svg" />
-    <img alt="GitHub contribution grid snake animation" src="https://raw.githubusercontent.com/abhir4j/abhir4j/output/snake-royal-v3.svg" />
-  </picture>
-</p>
-
-<br />
-
-<h3 align="center">⬇️ Check out my awesome projects ⬇️</h3>

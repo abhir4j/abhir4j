@@ -1,0 +1,67 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1000 264" width="1000" height="264" role="img" aria-labelledby="title desc">
+  <title id="title">Abhiraj Singh · @abhir4j</title>
+  <desc id="desc">Web development and competitive programming. A bundle of orange signal traces bends around two control points.</desc>
+  <defs>
+    <linearGradient id="night"><stop stop-color="#11151b"/><stop offset="1" stop-color="#0a0e14"/></linearGradient>
+    <linearGradient id="trace"><stop stop-color="#ff9235" stop-opacity="0"/><stop offset=".36" stop-color="#ff532c"/><stop offset=".68" stop-color="#ff9964"/><stop offset="1" stop-color="#ff603d"/></linearGradient>
+    <pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="1.5" cy="1.5" r="1.1" fill="#42464d"/></pattern>
+    <linearGradient id="fade"><stop stop-color="white" stop-opacity="0"/><stop offset=".45" stop-color="white"/></linearGradient>
+    <mask id="mask"><rect x="420" width="580" height="264" fill="url(#fade)"/></mask>
+    <clipPath id="frame"><rect width="1000" height="264" rx="21"/></clipPath>
+    <path id="signal" d="M490 170 C598 170 604 69 682 69 S813 193 880 193 S969 95 1030 95"/>
+    <style>
+      @media (prefers-reduced-motion:no-preference) {
+        #pulse {animation:travel 5.5s linear infinite}
+        @keyframes travel {to {stroke-dashoffset:-760}}
+      }
+    </style>
+  </defs>
+  <g clip-path="url(#frame)">
+    <rect width="1000" height="264" fill="url(#night)"/>
+    <rect x="420" width="580" height="264" fill="url(#grid)" mask="url(#mask)"/>
+    <g stroke="url(#trace)" fill="none"><path d="M446 220 C560 220 594 18 714 18 S868 283 1015 269" stroke-width="1.1" opacity="0.37"/>
+      <path d="M448 215 C562 215 595 27 715 27 S868 274 1014 261" stroke-width="1.1" opacity="0.43"/>
+      <path d="M450 210 C564 210 595 36 716 36 S867 265 1013 252" stroke-width="1.1" opacity="0.48"/>
+      <path d="M452 205 C566 205 596 44 717 44 S867 256 1013 244" stroke-width="1.1" opacity="0.54"/>
+      <path d="M454 200 C568 200 596 53 718 53 S867 247 1012 235" stroke-width="1.1" opacity="0.59"/>
+      <path d="M456 195 C570 195 597 62 719 62 S867 238 1011 227" stroke-width="1.1" opacity="0.64"/>
+      <path d="M458 191 C572 191 598 71 720 71 S866 229 1010 218" stroke-width="1.1" opacity="0.69"/>
+      <path d="M460 186 C574 186 598 79 721 79 S866 220 1009 210" stroke-width="1.1" opacity="0.73"/>
+      <path d="M463 181 C577 181 599 88 723 88 S866 210 1009 201" stroke-width="1.1" opacity="0.77"/>
+      <path d="M465 176 C579 176 600 97 724 97 S866 201 1008 193" stroke-width="1.1" opacity="0.81"/>
+      <path d="M467 171 C581 171 600 106 725 106 S865 192 1007 184" stroke-width="1.1" opacity="0.84"/>
+      <path d="M469 166 C583 166 601 115 726 115 S865 183 1006 176" stroke-width="1.1" opacity="0.87"/>
+      <path d="M471 161 C585 161 601 123 727 123 S865 174 1005 168" stroke-width="1.1" opacity="0.89"/>
+      <path d="M473 156 C587 156 602 132 728 132 S865 165 1005 159" stroke-width="1.1" opacity="0.91"/>
+      <path d="M475 151 C589 151 603 141 729 141 S864 156 1004 151" stroke-width="1.1" opacity="0.92"/>
+      <path d="M477 146 C591 146 603 150 730 150 S864 147 1003 142" stroke-width="1.1" opacity="0.93"/>
+      <path d="M479 142 C593 142 604 158 731 158 S864 138 1002 134" stroke-width="1.1" opacity="0.93"/>
+      <path d="M481 137 C595 137 604 167 732 167 S864 129 1001 125" stroke-width="1.1" opacity="0.93"/>
+      <path d="M483 132 C597 132 605 176 733 176 S863 120 1000 117" stroke-width="1.1" opacity="0.92"/>
+      <path d="M485 127 C599 127 606 185 734 185 S863 111 1000 108" stroke-width="1.1" opacity="0.90"/>
+      <path d="M487 122 C601 122 606 193 735 193 S863 102 999 100" stroke-width="1.1" opacity="0.89"/>
+      <path d="M489 117 C603 117 607 202 736 202 S863 93 998 92" stroke-width="1.1" opacity="0.86"/>
+      <path d="M491 112 C605 112 607 211 737 211 S862 84 997 83" stroke-width="1.1" opacity="0.83"/>
+      <path d="M493 107 C607 107 608 220 738 220 S862 75 996 75" stroke-width="1.1" opacity="0.80"/>
+      <path d="M496 102 C610 102 609 229 740 229 S862 65 996 66" stroke-width="1.1" opacity="0.76"/>
+      <path d="M498 97 C612 97 609 237 741 237 S862 56 995 58" stroke-width="1.1" opacity="0.72"/>
+      <path d="M500 93 C614 93 610 246 742 246 S861 47 994 49" stroke-width="1.1" opacity="0.68"/>
+      <path d="M502 88 C616 88 611 255 743 255 S861 38 993 41" stroke-width="1.1" opacity="0.63"/>
+      <path d="M504 83 C618 83 611 264 744 264 S861 29 992 32" stroke-width="1.1" opacity="0.58"/>
+      <path d="M506 78 C620 78 612 272 745 272 S861 20 992 24" stroke-width="1.1" opacity="0.53"/>
+      <path d="M508 73 C622 73 612 281 746 281 S860 11 991 15" stroke-width="1.1" opacity="0.47"/>
+      <path d="M510 68 C624 68 613 290 747 290 S860 2 990 7" stroke-width="1.1" opacity="0.41"/></g>
+    <g fill="none"><path d="M553 50h10m-5 -5v10" stroke="#aebed0" opacity=".6"/><path d="M649 215h10m-5 -5v10" stroke="#aebed0" opacity=".6"/><path d="M815 46h10m-5 -5v10" stroke="#aebed0" opacity=".6"/><path d="M912 212h10m-5 -5v10" stroke="#aebed0" opacity=".6"/><path d="M960 119h10m-5 -5v10" stroke="#aebed0" opacity=".6"/>
+      <use href="#signal" stroke="url(#trace)" stroke-width="2.4"/>
+      <use id="pulse" href="#signal" stroke="#fff3d7" stroke-linecap="round" stroke-width="2.6" stroke-dasharray="44 716" stroke-dashoffset="60"/>
+      <g stroke="#ff9468" stroke-width="2" fill="#11151b"><circle cx="682" cy="69" r="7"/><circle cx="880" cy="193" r="7"/></g>
+      <g fill="#ffe8d2"><circle cx="682" cy="69" r="2.7"/><circle cx="880" cy="193" r="2.7"/></g>
+    </g>
+    <path d="M45 59h9l5-11 7 22 6-16 3 5h8" stroke="#ff8154" fill="none" stroke-width="3" stroke-linejoin="round" stroke-linecap="round"/>
+    <text x="99" y="65" fill="#ff956f" font-family="Consolas,monospace" font-weight="bold" font-size="19" letter-spacing="1.1">@abhir4j</text>
+    <g font-family="Segoe UI, Helvetica, Arial, sans-serif">
+      <text x="42" y="151" font-weight="700" font-size="68" letter-spacing="-3.1" fill="#f5f5f3">Abhiraj Singh</text>
+      <text x="46" y="203" font-size="21" fill="#c3ccd6">Web development <tspan fill="#ff8154"> / </tspan> Competitive programming</text>
+    </g>
+  </g>
+</svg>
