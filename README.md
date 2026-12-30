@@ -1,5 +1,5 @@
 <p align="center">
-  <img width="100%" src="./assets/profile.svg" alt="Abhiraj Singh — a cat watching the sunset over Howrah Bridge">
+  <img width="100%" src="./assets/howrah.svg" alt="Abhiraj Singh — a cat watching the sunset over Howrah Bridge">
 </p>
 
 <p align="center">
