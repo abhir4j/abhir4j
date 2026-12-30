@@ -1,0 +1,8 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 25" width="48" height="50" shape-rendering="crispEdges">
+  <title>Layerbook • a book with a ribbon</title>
+  <path fill="#1c1934" d="M3 0h18v1h2v2h1v18h-1v2h-2v1H3v-1H1v-2H0V3h1V1h2z"/>
+  <path fill="#469f9b" d="M3 7h5v1h8V7h5v12h-7v1h-4v-1H3z"/>
+  <path fill="#fff0c8" d="M4 5h5v1h2v1h2V6h2V5h5v11h-5v1h-2v1h-2v-1H9v-1H4z"/>
+  <path fill="#75cec1" d="M11 7h2v11h-2zM5 8h4v1H5zM5 10h5v1H5zM5 12h3v1H5zM14 12h5v1h-5zM14 14h3v1h-3z"/>
+  <path fill="#fb685c" d="M15 5h3v6h-1v-1h-1v1h-1z"/>
+</svg>
