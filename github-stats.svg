@@ -1,0 +1,22 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="237" viewBox="0 0 1000 237" role="img" aria-labelledby="name desc">
+  <title id="name">GitHub stats and top languages for @abhir4j</title>
+  <desc id="desc">9 public repositories, 56 stars, 18 C++ solutions. Source bytes by language: HTML 42.9%, JavaScript 24.2%, TypeScript 13.4%, CSS 11.5%, Astro 6.9%, C++ 1.1%.</desc>
+  <defs><clipPath id="bar"><rect x="508" y="84" width="456" height="17" rx="8.5"/></clipPath></defs>
+  <rect width="1000" height="237" rx="20" fill="#11151b"/>
+  <path d="M462 31V206" stroke="#343a42"/>
+  <g font-family="Segoe UI, Helvetica, Arial, sans-serif" fill="#f4f5f6">
+  <g font-size="24" font-weight="650" letter-spacing="-.55"><text x="36" y="53">GitHub stats</text><text x="508" y="53">Top languages</text></g>
+  <text x="963" y="52" text-anchor="end" font-size="15" fill="#b9c3cc">by source bytes</text>
+  <path d="M37 72H87" stroke="#ff8154" stroke-width="3" stroke-linecap="round"/>
+  <g transform="translate(36 0)"><text y="146" font-size="54" font-weight="700" letter-spacing="-2">9</text><text y="181" font-size="17" fill="#b9c3cc">Public repos</text></g>
+  <g transform="translate(177 0)"><text y="146" font-size="54" font-weight="700" letter-spacing="-2">56</text><text y="181" font-size="17" fill="#b9c3cc">Stars earned</text></g>
+  <g transform="translate(318 0)"><text y="146" font-size="54" font-weight="700" letter-spacing="-2">18</text><text y="181" font-size="17" fill="#b9c3cc">C++ solutions</text></g>
+  <g clip-path="url(#bar)"><rect x="508.00" y="84" width="195.51" height="17" fill="#ff784f"/><rect x="703.51" y="84" width="110.51" height="17" fill="#f8cd60"/><rect x="814.03" y="84" width="61.24" height="17" fill="#769bff"/><rect x="875.26" y="84" width="52.25" height="17" fill="#6fcff3"/><rect x="927.51" y="84" width="31.56" height="17" fill="#c59ef6"/><rect x="959.08" y="84" width="4.92" height="17" fill="#73daa9"/></g>
+  <g transform="translate(509 137)" font-size="17"><circle cy="-6" r="5.5" fill="#ff784f"/><text x="17">HTML</text><text x="211" text-anchor="end" fill="#bdc8d3">42.9%</text></g>
+  <g transform="translate(750 137)" font-size="17"><circle cy="-6" r="5.5" fill="#f8cd60"/><text x="17">JavaScript</text><text x="211" text-anchor="end" fill="#bdc8d3">24.2%</text></g>
+  <g transform="translate(509 169)" font-size="17"><circle cy="-6" r="5.5" fill="#769bff"/><text x="17">TypeScript</text><text x="211" text-anchor="end" fill="#bdc8d3">13.4%</text></g>
+  <g transform="translate(750 169)" font-size="17"><circle cy="-6" r="5.5" fill="#6fcff3"/><text x="17">CSS</text><text x="211" text-anchor="end" fill="#bdc8d3">11.5%</text></g>
+  <g transform="translate(509 201)" font-size="17"><circle cy="-6" r="5.5" fill="#c59ef6"/><text x="17">Astro</text><text x="211" text-anchor="end" fill="#bdc8d3">6.9%</text></g>
+  <g transform="translate(750 201)" font-size="17"><circle cy="-6" r="5.5" fill="#73daa9"/><text x="17">C++</text><text x="211" text-anchor="end" fill="#bdc8d3">1.1%</text></g>
+  </g>
+</svg>
